@@ -1,4 +1,3 @@
-/* Reuse your simulator theme styles */
 :root {
   --bg: #0f172a;
   --panel: #111827;
@@ -76,8 +75,21 @@ svg { width: 100%; height: 240px; display: block; }
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
+  padding-bottom: 15px;
   margin-bottom: 12px;
 }
 .value.good { color: var(--accent); }
 .value.warn { color: var(--warn); }
 .value.bad { color: var(--danger); }
+
+select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #0b1020;
+  color: var(--text);
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+

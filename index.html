@@ -23,42 +23,48 @@
           <option value="batch">Batch Production Takt Time</option>
         </select>
       </div>
+	  
 
-      <div id="weeklyInputs">
-        <div class="row">
-          <div class="form-group">
-            <label>Working time per day (hours)</label>
-            <input id="workHours" type="number" step="0.1" value="8" />
-          </div>
-          <div class="form-group">
-            <label>Break time per day (minutes)</label>
-            <input id="breakMinutes" type="number" step="1" value="60" />
-          </div>
-        </div>
-        <div class="row">
-          <div class="form-group">
-            <label>Working days per week</label>
-            <input id="workDays" type="number" step="1" value="5" />
-          </div>
-          <div class="form-group">
-            <label>Weekly customer demand (units)</label>
-            <input id="weeklyDemand" type="number" step="1" value="1000" />
-          </div>
-        </div>
-      </div>
+		<div id="weeklyInputs">
+			<div class="row">
+				<div class="form-group">
+					<label>Working time per day (hours)</label>
+					<input id="workHours" type="number" step="0.1" value="8" />
+				</div>
+				<div class="form-group">
+					<label>Break time per day (minutes)</label>
+					<input id="breakMinutes" type="number" step="1" value="60" />
+				</div>
+			</div>
+			<div class="row">
+				<div class="form-group">
+					<label>Working days <br/>(per week)</label>
+					<input id="workDays" type="number" step="1" value="5" />
+				</div>
+				<div class="form-group">
+					<label>Weekly customer demand (units)</label>
+					<input id="weeklyDemand" type="number" step="1" value="1000" />
+				</div>
+			</div>
+		</div>
+	  
+	  
+	  
+	  
+		<div id="batchInputs" style="display:none;">
+			<div class="row">
+				<div class="form-group">
+					<label>Total available time for batch (minutes)</label>
+					<input id="batchTime" type="number" step="1" value="480" />
+				</div>
+				<div class="form-group">
+					<label>Total units in batch <br/> (nos)</label>
+					<input id="batchUnits" type="number" step="1" value="120" />
+				</div>
+			</div>
+		</div>
+	  
 
-      <div id="batchInputs" style="display:none;">
-        <div class="row">
-          <div class="form-group">
-            <label>Total available time for batch (minutes)</label>
-            <input id="batchTime" type="number" step="1" value="480" />
-          </div>
-          <div class="form-group">
-            <label>Total units in batch</label>
-            <input id="batchUnits" type="number" step="1" value="120" />
-          </div>
-        </div>
-      </div>
 
       <div class="btn-row">
         <button class="primary" id="calculateBtn">Calculate</button>
